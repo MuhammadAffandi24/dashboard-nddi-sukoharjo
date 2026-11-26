@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 .streamlit/secrets.toml
+# sisa ekstrak update, tidak dipakai dashboard
+dashboard_nddi_update.zip
+dashboard_nddi/

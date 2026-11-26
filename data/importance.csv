@@ -1,0 +1,619 @@
+model,fase,skenario,fitur,skor,persen_dalam_model,arah,metode
+GWR,Awal tanam,A tanpa hujan,riwayat_nddi,0.1493733741814335,58.88626070605794,0.1493733741814335,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,ketinggian,0.0351641094139224,13.86246327896072,0.0351641094139224,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,mt3,0.0336283999554011,13.25705292360915,0.0336283999554011,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,mt2,0.017301708796984,6.820713132194437,0.0172902327488739,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,log_hand,0.0058361724417955,2.300747196857533,0.0058361724417955,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0056484662321696,2.22674929156316,-0.0055011068360178,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0045975362576795,1.8124496427752577,0.0027110998865408,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,A tanpa hujan,kemiringan,0.0021144531863342,0.8335638279817963,0.0004186247559549,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,riwayat_nddi,0.1506097801582995,42.52440515820223,0.1506097801582995,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,hujan_jendela,0.0751394131953388,21.21548047351077,-0.0751394131953388,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0386189283488499,10.90398614323704,0.0385903262266667,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,ketinggian,0.0302765588511588,8.54853286439702,0.0302765588511588,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,mt3,0.0273624395814278,7.725736440584982,-0.0250188777433483,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,mt2,0.0141234851900867,3.98774107390544,-0.0141234851900867,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,log_hand,0.0063529205553589,1.793735887204707,0.0063529205553589,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,log_jarak_sungai,0.0054272162320567,1.5323649081127464,-0.0053425445337302,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,log_jarak_kanal,0.0044324235918107,1.251486964875874,0.0010482428386165,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Awal tanam,B dengan hujan,kemiringan,0.0018294078989124,0.516530085969204,0.000386471185752,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0251302049338278,42.55194922265626,0.0251302049338278,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,mt3,0.0157629353365594,26.69073434965912,-0.0157629353365594,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,nddi_tanam,0.0083355747112386,14.114288076370844,0.0083355747112386,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,mt2,0.003247764986179,5.499307751087369,-0.0022088875393742,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,ketinggian,0.0019844730304504,3.360227099134806,0.0012773789390554,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0015766596756821,2.6696934082987,-0.0014277336283167,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0013602778724703,2.303302942036329,-0.0012718621858996,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,log_hand,0.0009082477487994,1.537898803064726,0.000744057017792,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,A tanpa hujan,kemiringan,0.0007515673866925,1.2725983476918408,-0.0006225948551416,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,riwayat_nddi,0.0252852736221777,35.432956456235694,0.0252852736221777,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0133929468632625,18.76790855094521,0.0133929468632625,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,nddi_tanam,0.0082967389812865,11.626450852200108,0.0082967389812865,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,mt3,0.007245687504993,10.153583215912947,-0.0033351675302244,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,hujan_jendela,0.0057581420352981,8.069044419064044,-0.0010421006652056,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,mt2,0.0052719781433176,7.387769449588119,0.0052708046041493,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,ketinggian,0.0016790047029737,2.352835939971883,0.0012609827121763,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0014940044747236,2.0935899800535323,-0.0013199603462451,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0014163790895062,1.9848113709941544,-0.0013780218125917,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,kemiringan,0.0008101234283889,1.1352484687808164,-0.0006031610136906,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR,Menjelang panen,B dengan hujan,log_hand,0.0007106126828617,0.9958012962534738,0.000604006923747,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,riwayat_nddi,0.1395316345181391,54.595953627532026,0.1395316345181391,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,ketinggian,0.0371638109496527,14.541460122907395,0.036967478127487,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,mt3,0.0346860744960477,13.571971125022278,0.0343913982281314,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,mt2,0.0191591901659386,7.496610080237188,0.016633300372146,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0078898280545834,3.0871328074440347,-0.0053136276784671,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0065890483619741,2.578163583206221,0.0009452293400981,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,log_hand,0.0065147670695537,2.5490987907641296,0.0062936729796574,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,A tanpa hujan,kemiringan,0.0040370307948684,1.579609862886727,-0.00035021204401,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,riwayat_nddi,0.1417611744183926,38.23436753178439,0.1417611744183926,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,hujan_jendela,0.0776126045069546,20.93287430774076,-0.0776126045069546,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0437768744511692,11.80704882014313,0.0414737034787266,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,mt3,0.0346065797958629,9.333731159900555,-0.0254918644756501,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,ketinggian,0.0328624330962557,8.863317831175474,0.0326900264316542,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,mt2,0.0151426167466313,4.084111016002832,-0.0142408892454389,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,log_jarak_sungai,0.0078048904115775,2.105054855575721,-0.0054959671661572,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,log_jarak_kanal,0.0070967590436849,1.914064938259726,-0.0006973692867431,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,log_hand,0.006736457795892,1.8168881873842195,0.0065350987388251,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Awal tanam,B dengan hujan,kemiringan,0.0033685895017049,0.9085413520331852,-0.0002554295396987,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0235959966511428,38.77383579835778,0.0235959966511428,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,mt3,0.0146159891504028,24.01754720205264,-0.013820038908313,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,nddi_tanam,0.0079254542038874,13.02340665970778,0.0079254542038874,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,ketinggian,0.0043413241489093,7.133828343254336,0.0004726254073226,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,mt2,0.0041452203637441,6.811583172692153,-0.0010704283818164,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.002186453951101,3.5928639817193284,-0.0015217386264869,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0016875731468226,2.773084140501857,-0.0013004462766019,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,log_hand,0.0014449208305149,2.3743486597460626,0.0009203240536052,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,A tanpa hujan,kemiringan,0.0009125288853201,1.4995020419680667,-0.000636843885045,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,riwayat_nddi,0.0237235788399934,30.470588139357865,0.0237235788399934,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0135184133123303,17.36306343641636,0.0134381799444179,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,mt3,0.0097004623916746,12.459283495614809,-0.0018067056819161,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,nddi_tanam,0.0078757399215295,10.115608149183112,0.0078757399215295,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,hujan_jendela,0.0071574031883629,9.19297573822529,-0.0011191686369352,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,mt2,0.0064057923749727,8.227606065699577,0.0058340798528461,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,ketinggian,0.0035116051912487,4.510309182786053,0.0002000753934725,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0021386836168983,2.746927354023153,-0.0014902986301264,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0016554069567679,2.1262063334925667,-0.0013146774046127,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,log_hand,0.0012044416698637,1.5469860727095863,0.0007869832309062,Rata-rata |koefisien lokal| per +1 SD fitur
+GWR Queen,Menjelang panen,B dengan hujan,kemiringan,0.0009657778548278,1.2404460324916369,-0.0006557151798397,Rata-rata |koefisien lokal| per +1 SD fitur
+LightGBM,Awal tanam,A tanpa hujan,riwayat_nddi,5853.12370634824,49.7273057524101,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,log_jarak_kanal,1313.446866631508,11.158857595251389,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,log_jarak_sungai,1205.9064444638789,10.245209478080568,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,ketinggian,1198.2698894664643,10.180330393970378,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,kemiringan,944.0813366509974,8.020780635794578,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,log_hand,886.9157973378897,7.535110351935521,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,mt3,242.5180848911405,2.0603991241105635,,Total gain LightGBM
+LightGBM,Awal tanam,A tanpa hujan,mt2,126.17992367595434,1.0720066684469003,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,riwayat_nddi,5537.810015454888,41.656485769332,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,hujan_jendela,1858.3747777082024,13.979057112042936,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,hujan_30h_sebelum,1686.4975595027208,12.68616319291832,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,log_jarak_kanal,1013.4991943091154,7.62373838162434,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,ketinggian,839.4272236227989,6.314335106774275,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,log_jarak_sungai,826.5515164881945,6.217481529362649,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,kemiringan,637.7584841102362,4.7973435606253,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,log_hand,540.0590432658792,4.062429333548778,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,mt3,228.39868316054344,1.718059389588832,,Total gain LightGBM
+LightGBM,Awal tanam,B dengan hujan,mt2,125.6158139705658,0.9449066241825744,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,riwayat_nddi,178.08347900398076,40.51658811286352,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,nddi_tanam,65.927844729973,14.999545971546446,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,mt3,35.01554357097484,7.966546724873344,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,log_jarak_kanal,34.28383392118849,7.80007211047108,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,log_jarak_sungai,33.06548651913181,7.522880311750637,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,ketinggian,29.214672734960917,6.646764027044059,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,kemiringan,28.308684525545686,6.440638499166389,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,log_hand,25.81864651548676,5.874118544574326,,Total gain LightGBM
+LightGBM,Menjelang panen,A tanpa hujan,mt2,9.814077355666086,2.2328456977102022,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,riwayat_nddi,167.2881752809044,33.492700193586714,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,hujan_30h_sebelum,80.66406135796569,16.149720199427726,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,hujan_jendela,62.95999950985424,12.605196895901692,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,nddi_tanam,48.16353423940018,9.642802366844355,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,log_jarak_kanal,28.326772226952016,5.671291996916289,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,log_jarak_sungai,26.69721237383783,5.345038455587306,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,ketinggian,26.51235426357016,5.308028085576684,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,kemiringan,19.309126934036613,3.8658727570891234,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,log_hand,18.174932640278712,3.638796160800573,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,mt3,16.453845682553947,3.294218013628041,,Total gain LightGBM
+LightGBM,Menjelang panen,B dengan hujan,mt2,4.926511163357645,0.9863348746414976,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,riwayat_nddi,8983.10511713801,72.17508034819383,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,ketinggian,1058.637995366007,8.505664954250868,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,log_jarak_kanal,772.1152261085808,6.203587485148485,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,log_jarak_sungai,478.8296592794359,3.84717407632898,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,log_hand,383.6356304697693,3.0823342366060613,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,kemiringan,349.0006286650896,2.8040580720153243,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,mt3,324.177020277828,2.6046118998376664,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,A tanpa hujan,mt2,96.76836839690804,0.7774889276187859,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,riwayat_nddi,9715.17116086185,62.784751825904365,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,hujan_jendela,2028.2198050767183,13.10746614770184,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,hujan_30h_sebelum,1713.3495952188969,11.072602566200102,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,ketinggian,626.2537225484848,4.047194218116824,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,log_jarak_kanal,600.126363158226,3.878344925806663,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,log_jarak_sungai,224.79049342870712,1.4527191656283631,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,mt3,208.69842118024823,1.3487233897686215,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,log_hand,139.8576316535473,0.9038365406984494,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,kemiringan,121.37206718325616,0.784372708470297,,Total gain LightGBM
+LightGBM Optuna,Awal tanam,B dengan hujan,mt2,95.93562662601472,0.6199885117044731,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,riwayat_nddi,265.17492720508017,60.68241748180398,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,mt3,62.38337270193733,14.275760933062346,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,nddi_tanam,49.01182601042092,11.21582692171254,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,ketinggian,13.86135947634466,3.172022375849989,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,log_jarak_kanal,13.474492656532677,3.08349208334789,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,log_jarak_sungai,11.264643972506748,2.5777920843733737,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,log_hand,8.046302906936035,1.8413094983377871,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,kemiringan,6.90587478177622,1.5803348416146117,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,A tanpa hujan,mt2,6.865273950155824,1.5710437798974837,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,riwayat_nddi,303.1157758892514,55.42212814967941,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,hujan_30h_sebelum,94.965674365405,17.363661653899538,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,nddi_tanam,51.51227213535458,9.418578558609486,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,hujan_jendela,43.15954008791596,7.891352914959003,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,mt3,21.40425506234169,3.913585043646654,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,ketinggian,14.801627960987387,2.7063511269616187,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,log_jarak_kanal,6.474630238022655,1.1838307845269938,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,mt2,4.62910732626915,0.8463926983095906,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,log_jarak_sungai,3.2600120245479047,0.5960653273949132,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,log_hand,1.8908029235899448,0.3457171492627229,,Total gain LightGBM
+LightGBM Optuna,Menjelang panen,B dengan hujan,kemiringan,1.7082373378798366,0.3123365927500729,,Total gain LightGBM
+MGWR,Awal tanam,A tanpa hujan,riwayat_nddi,0.1467387532392862,57.44630733801289,0.1467387532392862,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,ketinggian,0.0367087342154301,14.370990492813108,0.0367087342154301,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,mt3,0.0344122788769139,13.471958190492156,0.0344122788769139,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,mt2,0.0179509281012805,7.027554139206414,0.017936466656797,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0066578185877339,2.606449110058957,-0.0066371541480743,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,log_hand,0.0061090011242231,2.3915942337203577,0.0061090011242231,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0050143770514687,1.9630631912049772,0.0032375540226101,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,A tanpa hujan,kemiringan,0.0018444632691964,0.722083304491149,0.0003126548337571,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,riwayat_nddi,0.1479757680774149,41.51629510305343,0.1479757680774149,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,hujan_jendela,0.0759841574692054,21.318224906919006,-0.0759841574692054,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0393794276100354,11.048349056666204,0.0393794276100354,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,ketinggian,0.0344163311433887,9.655895547477932,0.0344163311433887,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,mt3,0.0246263289359055,6.9091983957335765,-0.0246263289359055,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,mt2,0.0146475651282304,4.109542016951512,-0.0146475651282304,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,log_jarak_sungai,0.0065807370032556,1.846301073293404,-0.0065527955076003,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,log_hand,0.0063641271223959,1.7855286924309717,0.0063614814559075,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,log_jarak_kanal,0.0048673115188135,1.365579945953306,0.001907422149965,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Awal tanam,B dengan hujan,kemiringan,0.0015864092224504,0.4450852615206589,0.0004049302478981,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0246465943258864,41.55197070713414,0.0246465943258864,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,mt3,0.0166861828622363,28.13142344690213,-0.0166861828622363,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,nddi_tanam,0.0083319501227442,14.046928466297189,0.0083319501227442,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,mt2,0.0033713876541816,5.683860382357818,-0.0033614350335233,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,ketinggian,0.0021181628587427,3.571034597951663,0.0017735613687789,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0014571608866455,2.4566439353401357,-0.0013221584054621,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0014290847738846,2.409310100913088,-0.0012259162620262,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,log_hand,0.0006664339373009,1.1235484738709869,0.0006081100093551,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,A tanpa hujan,kemiringan,0.0006081458248639,1.025279889232846,-0.0006081458248639,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,riwayat_nddi,0.0250255580773183,39.94844742474682,0.0250255580773183,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0105737140845658,16.878882776021825,0.0105737140845658,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,nddi_tanam,0.008091773163416,12.916945699791707,0.008091773163416,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,mt3,0.0056637633489042,9.041099170330826,-0.0054383985541097,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,hujan_jendela,0.0039975549690903,6.381320808784662,-0.000742917808522,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,mt2,0.0033995588994958,5.426736120899106,0.0033995588994958,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,ketinggian,0.002143537942459,3.4217423856328484,0.0020434450043938,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0014071457146618,2.246235086044867,-0.0013136876482517,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0012980832509775,2.072138025629983,-0.0009826669641788,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,kemiringan,0.0006185067073323,0.9873259410791568,-0.0006185067073323,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR,Menjelang panen,B dengan hujan,log_hand,0.0004254363383489,0.6791265610382061,0.0004254363383489,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,riwayat_nddi,0.137149694630806,52.83391249973742,0.137149694630806,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,ketinggian,0.0433491320751286,16.699302591684155,0.0433016860088333,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,mt3,0.0358684243300513,13.81752396648589,0.0358684243300513,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,mt2,0.0185032407473722,7.127967767189314,0.0179074321922388,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0078857883944096,3.037827062927337,-0.0064425867632024,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0068571715937012,2.6415749955007346,0.0026030939873444,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,log_hand,0.0055647651601404,2.1437037562780463,0.0055647651601404,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,A tanpa hujan,kemiringan,0.0044082648219188,1.6981873601971127,0.0002067613684002,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,riwayat_nddi,0.13921920794124,37.49648327082431,0.13921920794124,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,hujan_jendela,0.0784329661916411,21.124674160818987,-0.0784329661916411,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0424003789816832,11.419868886442224,0.0417001307500982,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,ketinggian,0.0406116079864661,10.938091819259048,0.0404955836140519,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,mt3,0.0301773465680545,8.127789171337,-0.0257374241867604,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,mt2,0.0157127436079067,4.231978019019464,-0.0148043997660518,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,log_jarak_sungai,0.0076628818697449,2.063875567777022,-0.0060824189968527,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,log_jarak_kanal,0.0073397147672748,1.976835639661899,0.0011409762524211,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,log_hand,0.0060501092335861,1.6295008642742113,0.005730215045245,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Awal tanam,B dengan hujan,kemiringan,0.0036790830277093,0.9909026005858472,0.0003507325380122,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0228503043329589,39.383385246790645,0.0228503043329589,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,mt3,0.0147337536194095,25.39419547631736,-0.0144630994034561,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,nddi_tanam,0.0079392033307589,13.68352468185236,0.0079392033307589,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,ketinggian,0.0038699435306968,6.669997682828422,0.0015474598943712,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,mt2,0.0033866811503826,5.837076238025436,-0.0017134943360396,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0016869827499151,2.9075801607057383,-0.0010200498229708,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0014409579549187,2.483546890057762,-0.0011970703778828,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,log_hand,0.0012576906739641,2.16767862748248,0.0008581366373381,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,A tanpa hujan,kemiringan,0.0008546457023264,1.4730149959397998,-0.0005797725995239,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,riwayat_nddi,0.0231849215020745,33.08855023532086,0.0231849215020745,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0117466153640419,16.76427813367047,0.0117466153640419,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,mt3,0.0078091149479981,11.144842229770427,-0.0033440284349991,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,nddi_tanam,0.0077018985357353,10.99182745062222,0.0077018985357353,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,hujan_jendela,0.0064284969419204,9.174481957219824,-0.0008986286569992,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,mt2,0.0045616171403462,6.510149188520693,0.0045418870841716,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,ketinggian,0.0036346278111194,5.187188790100437,0.0018062251037394,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0016926742463053,2.4157138865403613,-0.0008704887940321,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0014040124391946,2.003747828999637,-0.00113004718011,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,log_hand,0.0010511119500093,1.5001030112488285,0.0007508963136724,Rata-rata |koefisien lokal| per +1 SD fitur
+MGWR Queen,Menjelang panen,B dengan hujan,kemiringan,0.0008542271699051,1.2191172879862346,-0.0006079195544782,Rata-rata |koefisien lokal| per +1 SD fitur
+Random Forest,Awal tanam,A tanpa hujan,riwayat_nddi,0.5703529999631388,57.03529999631389,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,ketinggian,0.1033522201736594,10.335222017365943,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0935999253639767,9.359992536397677,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0790822056917967,7.908220569179679,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,kemiringan,0.0695065279112735,6.950652791127352,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,log_hand,0.0596348034672325,5.963480346723258,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,mt3,0.0181567438641094,1.8156743864109448,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,A tanpa hujan,mt2,0.0063145735648127,0.6314573564812703,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,riwayat_nddi,0.504902605602561,50.49026056025608,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,hujan_jendela,0.1117993034105002,11.17993034105002,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.1031539340153511,10.315393401535111,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,ketinggian,0.0780149775859088,7.801497758590882,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,log_jarak_kanal,0.0656314911031616,6.56314911031616,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,log_jarak_sungai,0.0470452115709832,4.704521157098322,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,kemiringan,0.0409298433207838,4.092984332078385,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,log_hand,0.0352138865062439,3.52138865062439,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,mt3,0.0076676869968092,0.7667686996809233,,Penurunan impurity Random Forest
+Random Forest,Awal tanam,B dengan hujan,mt2,0.005641059887697,0.5641059887697041,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,riwayat_nddi,0.4779273891671646,47.79273891671647,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,nddi_tanam,0.1429696591797689,14.296965917976896,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,mt3,0.1148023643523057,11.48023643523057,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0566240206139913,5.662402061399133,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.052978540617898,5.297854061789804,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,ketinggian,0.0489712735605512,4.897127356055128,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,kemiringan,0.047296361984328,4.7296361984328,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,log_hand,0.0414416439338733,4.144164393387335,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,A tanpa hujan,mt2,0.0169887465901187,1.698874659011875,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,riwayat_nddi,0.426820661690597,42.6820661690597,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.1368330891514145,13.683308915141456,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,nddi_tanam,0.11702998399036,11.702998399036009,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,hujan_jendela,0.0832752778552752,8.32752778552753,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,mt3,0.0515000222772295,5.150002227722957,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0407768017684516,4.0776801768451625,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,ketinggian,0.040187316322684,4.018731632268409,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0355354399243942,3.553543992439427,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,kemiringan,0.0301756822559396,3.0175682255939678,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,log_hand,0.0285399384528411,2.853993845284118,,Penurunan impurity Random Forest
+Random Forest,Menjelang panen,B dengan hujan,mt2,0.0093257863108126,0.9325786310812622,,Penurunan impurity Random Forest
+SAR,Awal tanam,A tanpa hujan,riwayat_nddi,0.2494250075529752,72.7910361243031,0.2494250075529752,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,mt3,0.0383752840510881,11.199264721080008,0.0383752840510881,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,log_hand,0.0180704921144562,5.273608517413587,0.0180704921144562,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,mt2,0.0144143715127074,4.206623256361992,0.0144143715127074,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,ketinggian,0.0097018251161897,2.831335596348523,-0.0097018251161897,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,log_jarak_sungai,0.009467488293228,2.7629478259609312,-0.009467488293228,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,kemiringan,0.003001305905006,0.875887180257883,-0.003001305905006,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0002031857239068,0.0592967782739587,0.0002031857239068,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,riwayat_nddi,0.2477482409123386,49.41285150914381,0.2477482409123386,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,hujan_jendela,0.1021569693074867,20.374986867418777,-0.1021569693074867,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,mt3,0.0461191894638882,9.198372720262904,-0.0461191894638882,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0353112580449802,7.0427541440951895,0.0353112580449802,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,mt2,0.0266072856935722,5.306765659349518,-0.0266072856935722,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,log_hand,0.0181625828380286,3.622487915527055,0.0181625828380286,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,ketinggian,0.0129946080438225,2.591746505744616,-0.0129946080438225,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,log_jarak_sungai,0.0082499642745577,1.6454375544838125,-0.0082499642745577,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,kemiringan,0.0029381155474564,0.5860007995557938,-0.0029381155474564,|Respons total rata-rata per +1 SD fitur|
+SAR,Awal tanam,B dengan hujan,log_jarak_kanal,0.0010960074796446,0.2185963244185192,-0.0010960074796446,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0394032683854965,47.38165720117212,0.0394032683854965,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,nddi_tanam,0.0160933974012869,19.35199464698932,0.0160933974012869,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,mt3,0.0143271815615747,17.228154750212518,-0.0143271815615747,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,ketinggian,0.0041019193195822,4.932477508359392,-0.0041019193195822,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,log_hand,0.002643674575804,3.1789668125171926,0.002643674575804,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,mt2,0.0021099894794888,2.5372209542906465,-0.0021099894794888,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0018530939909844,2.228309169264127,-0.0018530939909844,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0014352655126838,1.72587862126893,-0.0014352655126838,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,A tanpa hujan,kemiringan,0.0011936496910794,1.435340335925761,-0.0011936496910794,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,riwayat_nddi,0.0395803294381766,38.67054115630136,0.0395803294381766,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0213372331239087,20.84677827071971,0.0213372331239087,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,nddi_tanam,0.0158271317484705,15.463331365683237,0.0158271317484705,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,hujan_jendela,0.007105125275878,6.9418077944673415,-0.007105125275878,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,mt2,0.0061331407297275,5.99216515811904,0.0061331407297275,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,ketinggian,0.0038490253150671,3.760552121993848,-0.0038490253150671,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,log_hand,0.0023626333188944,2.308326138069778,0.0023626333188944,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0018811184732308,1.8378793297457443,-0.0018811184732308,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,mt3,0.0016168561183653,1.5796912748472056,0.0016168561183653,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0015786870738393,1.5423995789924174,-0.0015786870738393,|Respons total rata-rata per +1 SD fitur|
+SAR,Menjelang panen,B dengan hujan,kemiringan,0.0010813843709437,1.0565278110603198,-0.0010813843709437,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,riwayat_nddi,0.2636355224988271,70.13715710703539,0.2636355224988271,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,mt3,0.0382141455616223,10.166427898495918,0.0382141455616223,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,ketinggian,0.0283220856086399,7.534760676801155,0.0283220856086399,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,mt2,0.0155322567688984,4.132175827071609,0.0155322567688984,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,log_hand,0.01490696967045,3.9658254845790655,0.01490696967045,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0079419873204518,2.11287313316851,-0.0079419873204518,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0045006495659271,1.1973453451840657,0.0045006495659271,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,A tanpa hujan,kemiringan,0.0028320524178974,0.7534345276642819,-0.0028320524178974,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,riwayat_nddi,0.2551241649229213,47.2553295112161,0.2551241649229213,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,hujan_jendela,0.1088321309795775,20.15841271798597,-0.1088321309795775,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0508480455048083,9.418320471747483,0.0508480455048083,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,mt3,0.0462130638712707,8.55980679689653,-0.0462130638712707,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,mt2,0.0303280311404265,5.6175043449932325,-0.0303280311404265,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,ketinggian,0.0227948108490715,4.222164913873045,0.0227948108490715,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,log_hand,0.0143829370086475,2.664077030445345,0.0143829370086475,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,log_jarak_sungai,0.0067491204285789,1.250104669072539,-0.0067491204285789,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,log_jarak_kanal,0.0024183378284772,0.4479362078016401,0.0024183378284772,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Awal tanam,B dengan hujan,kemiringan,0.0021937843907374,0.4063433359681118,-0.0021937843907374,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0624191050443927,52.97714751258936,0.0624191050443927,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,nddi_tanam,0.0205292275384883,17.42383065012731,0.0205292275384883,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,mt3,0.0150387238802347,12.76385960416562,-0.0150387238802347,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0064340219078605,5.460766018185353,-0.0064340219078605,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,mt2,0.004305265626906,3.6540205444353697,-0.004305265626906,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,log_hand,0.0040407952836967,3.4295558653129,0.0040407952836967,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,kemiringan,0.0023770691513559,2.017496774256011,-0.0023770691513559,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0017202160068289,1.4600039055747822,-0.0017202160068289,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,A tanpa hujan,ketinggian,0.0009582745448493,0.8133191253532949,-0.0009582745448493,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,riwayat_nddi,0.0608131843820785,41.06708944525474,0.0608131843820785,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0298023933503618,20.125529781707243,0.0298023933503618,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,nddi_tanam,0.0197001592237399,13.30350004111124,0.0197001592237399,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,hujan_jendela,0.011568667741157,7.812311059121882,-0.011568667741157,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0061624463058566,4.161494521552741,-0.0061624463058566,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,mt2,0.006029872926593,4.071967836186756,0.006029872926593,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,mt3,0.0059013589300384,3.985182448361685,0.0059013589300384,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,log_hand,0.0034931203238222,2.358901054747637,0.0034931203238222,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,kemiringan,0.002102093928309,1.4195421643079464,-0.002102093928309,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0018933375462897,1.2785691647887625,-0.0018933375462897,|Respons total rata-rata per +1 SD fitur|
+SAR Queen,Menjelang panen,B dengan hujan,ketinggian,0.0006158937204608,0.4159124828593691,-0.0006158937204608,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,riwayat_nddi,0.1757331437285594,52.91742520867245,0.1757331437285594,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0379757724218111,11.435407426482906,0.0379757724218111,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,log_hand,0.0327759272412975,9.86961048802078,0.0327759272412975,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,mt3,0.0304231279651285,9.161126720610316,0.0304231279651285,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,kemiringan,0.0185997540609734,5.6008279004076655,-0.0185997540609734,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0146810566782907,4.420815005493344,0.0146810566782907,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,ketinggian,0.0110410186359435,3.324713059236925,0.0110410186359435,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,A tanpa hujan,mt2,0.0108595687631673,3.2700741910756226,0.0108595687631673,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,riwayat_nddi,0.1805997608228404,50.09845110167385,0.1805997608228404,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,hujan_jendela,0.0776572293472323,21.54214872388556,-0.0776572293472323,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0326751899684537,9.064111709861455,0.0326751899684537,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,mt3,0.0270219003286808,7.495886739399894,-0.0270219003286808,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,mt2,0.0163095997394062,4.524289962011828,-0.0163095997394062,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,ketinggian,0.0120299023734037,3.337100077353246,0.0120299023734037,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,log_hand,0.007013811938617,1.9456344396149567,0.007013811938617,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,log_jarak_sungai,0.0040096986232944,1.1122921176435931,-0.0040096986232944,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,log_jarak_kanal,0.0023420764171003,0.6496930024928791,0.0023420764171003,|Respons total rata-rata per +1 SD fitur|
+SLM,Awal tanam,B dengan hujan,kemiringan,0.0008305399058735,0.2303921260627372,0.0008305399058735,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0265361210835441,20.842058643701478,-0.0265361210835441,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,mt3,0.0263730215290993,20.71395663256736,-0.0263730215290993,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0209181646238256,16.42959091254444,0.0209181646238256,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,ketinggian,0.0127911895581301,10.046484263993383,0.0127911895581301,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0119177370707833,9.36045528837734,-0.0119177370707833,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,log_hand,0.0104505885475412,8.208124265159492,-0.0104505885475412,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,nddi_tanam,0.0102069838516514,8.01679172859052,0.0102069838516514,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,mt2,0.0054059302262765,4.245937620087398,-0.0054059302262765,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,A tanpa hujan,kemiringan,0.002720321173238,2.136600644978601,-0.002720321173238,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,riwayat_nddi,0.0291940599020206,41.1258916078469,0.0291940599020206,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0150568017591381,21.21062980569874,0.0150568017591381,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,nddi_tanam,0.0107798607403271,15.185670846818171,0.0107798607403271,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,mt2,0.0054366204253227,7.658608055036385,0.0054366204253227,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,hujan_jendela,0.0029482256463763,4.1531876270472345,-0.0029482256463763,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,mt3,0.0027123598899042,3.820921763127381,-0.0027123598899042,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0020089055121129,2.829960293937869,-0.0020089055121129,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0012370032426764,1.742575765330396,-0.0012370032426764,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,log_hand,0.0007577695598801,1.0674756744332896,0.0007577695598801,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,kemiringan,0.0007346136862863,1.0348558212611263,-0.0007346136862863,|Respons total rata-rata per +1 SD fitur|
+SLM,Menjelang panen,B dengan hujan,ketinggian,0.0001208361121976,0.1702227394625252,0.0001208361121976,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,riwayat_nddi,0.21820253242069,68.78616182439744,0.21820253242069,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,mt3,0.0361020780241958,11.380818332491044,0.0361020780241958,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,ketinggian,0.025958074223027,8.18302278322024,0.025958074223027,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,mt2,0.0158677452677336,5.002147691257251,0.0158677452677336,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,log_hand,0.0098269889718894,3.097859801020624,0.0098269889718894,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0058867929881752,1.855752500299369,-0.0058867929881752,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,log_jarak_kanal,0.00459160405565,1.4474571678965304,0.00459160405565,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,A tanpa hujan,kemiringan,0.0007828318600024,0.2467798994174906,-0.0007828318600024,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,riwayat_nddi,0.2202960927150184,47.814700376956345,0.2202960927150184,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,hujan_jendela,0.0946647638784028,20.546743545545286,-0.0946647638784028,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0438930883532618,9.526881944953402,0.0438930883532618,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,mt3,0.0370421882024674,8.039911686037193,-0.0370421882024674,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,mt2,0.024037886598997,5.2173614668379615,-0.024037886598997,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,ketinggian,0.0216511053648682,4.699316738178851,0.0216511053648682,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,log_hand,0.0104343113508596,2.264740444246723,0.0104343113508596,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,log_jarak_sungai,0.0052705231359221,1.1439534921753785,-0.0052705231359221,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,log_jarak_kanal,0.0027752631348132,0.6023637261236834,0.0027752631348132,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Awal tanam,B dengan hujan,kemiringan,0.000663571921158,0.1440265789451707,-0.000663571921158,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0310364703148788,46.33962745769776,0.0310364703148788,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,mt3,0.0159424338355214,23.803172113708342,-0.0159424338355214,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,nddi_tanam,0.0108821902369869,16.24787343372681,0.0108821902369869,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0026894747066132,4.015574409620059,-0.0026894747066132,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,mt2,0.0023693177978043,3.5375576850474024,-0.0023693177978043,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0011364058219611,1.6967336135898905,-0.0011364058219611,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,ketinggian,0.0011146952296693,1.6643181762517096,0.0011146952296693,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,log_hand,0.0009060696937917,1.352825615640091,0.0009060696937917,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,A tanpa hujan,kemiringan,0.0008990317653284,1.3423174947179413,-0.0008990317653284,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,riwayat_nddi,0.034524245859062,42.13524778802745,0.034524245859062,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0171871585058018,20.976133276607857,0.0171871585058018,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,nddi_tanam,0.0117599450668455,14.352469895734586,0.0117599450668455,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,mt2,0.0054125494390438,6.605766646143863,0.0054125494390438,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,hujan_jendela,0.0040736250252607,4.971671228839251,-0.0040736250252607,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0030781566753888,3.7567480772019377,-0.0030781566753888,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,mt3,0.0016312610948669,1.9908788368550123,-0.0016312610948669,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0013164571783123,1.6066751939191024,-0.0013164571783123,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,log_hand,0.0010441700680954,1.2743613497495956,0.0010441700680954,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,kemiringan,0.0009904690415614,1.2088217267056989,-0.0009904690415614,|Respons total rata-rata per +1 SD fitur|
+SLM Queen,Menjelang panen,B dengan hujan,ketinggian,0.0009186959478503,1.1212259802156532,0.0009186959478503,|Respons total rata-rata per +1 SD fitur|
+SLX,Awal tanam,A tanpa hujan,riwayat_nddi,0.1498788360126918,46.56954986302189,0.1498788360126918,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,mt3,0.033787046479334,10.498130273778909,0.033787046479334,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,ketinggian,0.028436445746297,8.835620247258642,0.028436445746297,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,W_riwayat_nddi,0.0251333577464651,7.809302420123288,0.0251333577464651,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,mt2,0.0159235530530936,4.947681191223864,0.0159235530530936,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0125341817378731,3.894553874068194,0.0125341817378731,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,W_log_jarak_kanal,0.012399345095245,3.852658154036709,-0.012399345095245,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,W_kemiringan,0.0110092483634308,3.420734736502561,0.0110092483634308,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,W_ketinggian,0.0107514071614693,3.3406196980426284,-0.0107514071614693,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,W_log_hand,0.0083555956601685,2.5962059693238864,-0.0083555956601685,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0053852280031319,1.6732692265795188,-0.0053852280031319,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,log_hand,0.004656463268014,1.446831348001304,0.004656463268014,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,W_log_jarak_sungai,0.0029373026688301,0.9126629665531186,0.0029373026688301,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,A tanpa hujan,kemiringan,0.0006506935942731,0.2021800314854789,0.0006506935942731,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,riwayat_nddi,0.1503701216441069,35.367194194329485,0.1503701216441069,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,hujan_jendela,0.0709897864563449,16.69686461621564,-0.0709897864563449,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0331753107992153,7.802864336773442,0.0331753107992153,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,ketinggian,0.0290029640594747,6.821524455039914,0.0290029640594747,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,W_riwayat_nddi,0.0278894801492534,6.559631990935483,0.0278894801492534,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,mt3,0.0209793570780238,4.934364538234248,-0.0209793570780238,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,W_ketinggian,0.0155225408626346,3.650916226413328,-0.0155225408626346,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,W_log_jarak_kanal,0.0149809428546276,3.523531864978929,-0.0149809428546276,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,mt2,0.0140519184366374,3.305024447128328,-0.0140519184366374,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,log_jarak_kanal,0.0130950085028827,3.079958329713825,0.0130950085028827,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,W_kemiringan,0.0104111576005019,2.448714070446806,0.0104111576005019,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,W_log_hand,0.0090705481236175,2.1334014592091304,-0.0090705481236175,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,log_jarak_sungai,0.0055867284703826,1.3140037965165563,-0.0055867284703826,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,log_hand,0.005057348550909,1.1894931410093896,0.005057348550909,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,W_log_jarak_sungai,0.0041720224811126,0.9812636157989154,0.0041720224811126,|Koefisien × SD fitur sumber|
+SLX,Awal tanam,B dengan hujan,kemiringan,0.0008131298964277,0.1912489172565705,0.0008131298964277,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0232689038338296,32.25624220580481,0.0232689038338296,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,mt3,0.015998733067946,22.17805413228838,-0.015998733067946,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,nddi_tanam,0.0091371995178554,12.666334556860807,0.0091371995178554,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,W_riwayat_nddi,0.0056124357045195,7.780172488670921,0.0056124357045195,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,ketinggian,0.0038338577290166,5.31463984607499,0.0038338577290166,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,W_ketinggian,0.0036435213629622,5.050788314096121,-0.0036435213629622,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,W_log_jarak_kanal,0.0033824769313386,4.6889185641045925,-0.0033824769313386,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,mt2,0.0020542690326306,2.8477061036318534,-0.0020542690326306,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,W_kemiringan,0.0017480017184473,2.4231466685777256,-0.0017480017184473,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0009198418514885,1.2751198666055803,-0.0009198418514885,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0008311928449212,1.1522312317322712,0.0008311928449212,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,W_log_hand,0.0006069463380997,0.8413721689463362,-0.0006069463380997,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,log_hand,0.0005474166004936,0.7588497756103503,0.0005474166004936,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,kemiringan,0.0004218436269394,0.5847757290462424,-0.0004218436269394,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,A tanpa hujan,W_log_jarak_sungai,0.0001310368986266,0.1816483479490354,0.0001310368986266,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,riwayat_nddi,0.0233815977301668,29.998947891361457,0.0233815977301668,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0133045274656589,17.06991244856402,0.0133045274656589,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,nddi_tanam,0.0090693637441066,11.636132547787126,0.0090693637441066,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,W_riwayat_nddi,0.0060186510425005,7.722021441131594,0.0060186510425005,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,mt2,0.0050649387279801,6.498393938989803,0.0050649387279801,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,mt3,0.0040053543686788,5.138930982351472,-0.0040053543686788,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,ketinggian,0.0034909315289871,4.478918602524778,0.0034909315289871,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,W_log_jarak_kanal,0.0033419596861268,4.287785447176707,-0.0033419596861268,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,W_ketinggian,0.0033325937269342,4.275768778127224,-0.0033325937269342,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,hujan_jendela,0.0019603194201054,2.515119831109544,-0.0019603194201054,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,W_kemiringan,0.0015476062029833,1.985602454350113,-0.0015476062029833,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0007777795577213,0.9979030814025456,-0.0007777795577213,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0007598548235026,0.9749053729483634,0.0007598548235026,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,W_log_hand,0.0007457552303434,0.9568153790414088,-0.0007457552303434,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,log_hand,0.0004673591614199,0.5996289599961213,0.0004673591614199,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,kemiringan,0.0004079936990389,0.523462162796661,-0.0004079936990389,|Koefisien × SD fitur sumber|
+SLX,Menjelang panen,B dengan hujan,W_log_jarak_sungai,0.0002648064113799,0.3397506803410549,-0.0002648064113799,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,W_kemiringan,0.2608725920373288,30.444813168406508,0.2608725920373288,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,riwayat_nddi,0.150446125779196,17.55762901532716,0.150446125779196,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,W_ketinggian,0.1283931227640502,14.983960576818498,0.1283931227640502,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,W_log_jarak_kanal,0.1163001914580768,13.572669987057912,-0.1163001914580768,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,W_log_hand,0.0722453941657479,8.431309362462088,-0.0722453941657479,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,W_riwayat_nddi,0.0467268587067232,5.453200246767038,-0.0467268587067232,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,mt3,0.0349890712640191,4.083356282275519,0.0349890712640191,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,ketinggian,0.0213089785295672,2.4868379812373327,0.0213089785295672,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,mt2,0.0075038383408044,0.8757261717207422,0.0075038383408044,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,log_hand,0.0066235066951843,0.7729881559413607,0.0066235066951843,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,W_log_jarak_sungai,0.004449212434176,0.5192398336949772,-0.004449212434176,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,log_jarak_kanal,0.0032534451137452,0.3796892876637101,0.0032534451137452,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,kemiringan,0.002896887763669,0.3380777031652538,0.002896887763669,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,A tanpa hujan,log_jarak_sungai,0.0008611738373455,0.1005022274618768,-0.0008611738373455,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,W_kemiringan,0.2595910482352509,28.328406435302146,0.2595910482352509,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,riwayat_nddi,0.1505388418393368,16.427860378527896,0.1505388418393368,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,W_ketinggian,0.123944690291079,13.52571895653889,0.123944690291079,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,W_log_jarak_kanal,0.1109116883730682,12.103465847599264,-0.1109116883730682,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,hujan_jendela,0.0729662983342961,7.962597205664204,-0.0729662983342961,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,W_log_hand,0.0457519113196681,4.992771314213059,-0.0457519113196681,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,W_riwayat_nddi,0.0374936814838737,4.091575017904276,-0.0374936814838737,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.0311268741700949,3.3967840899962867,0.0311268741700949,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,mt2,0.0232786499276132,2.5403304963618383,-0.0232786499276132,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,mt3,0.0214750635160765,2.343510423965132,-0.0214750635160765,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,ketinggian,0.0177465109217537,1.936624462274895,0.0177465109217537,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,W_log_jarak_sungai,0.0088852679662015,0.9696231204591604,-0.0088852679662015,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,log_hand,0.0075139226062769,0.8199722408036159,0.0075139226062769,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,kemiringan,0.0026985196363469,0.2944814990800593,0.0026985196363469,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,log_jarak_kanal,0.0018946102318841,0.2067532337889289,0.0018946102318841,|Koefisien × SD fitur sumber|
+SLX Queen,Awal tanam,B dengan hujan,log_jarak_sungai,0.0005454676465227,0.0595252775203556,-0.0005454676465227,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,W_log_hand,0.0322114689294225,17.457267324805755,-0.0322114689294225,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,W_kemiringan,0.0275879209956039,14.951497952829126,0.0275879209956039,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0245482663700104,13.304132429377376,0.0245482663700104,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,W_log_jarak_kanal,0.0219532301025299,11.89773143790959,-0.0219532301025299,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,W_ketinggian,0.0199295267228141,10.800968947406048,0.0199295267228141,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,mt3,0.0160072934423601,8.675282750444302,-0.0160072934423601,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,W_riwayat_nddi,0.0137954976408256,7.4765820435665,-0.0137954976408256,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,W_log_jarak_sungai,0.0119305054593138,6.465834376558192,0.0119305054593138,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,nddi_tanam,0.0090313248560003,4.89459989092113,0.0090313248560003,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0026719536587148,1.448086996649545,-0.0026719536587148,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,mt2,0.0019233708765553,1.0423864751508822,-0.0019233708765553,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,ketinggian,0.0015775298394556,0.8549551149181168,0.0015775298394556,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,kemiringan,0.0005785776567685,0.3135648623941386,-0.0005785776567685,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,log_hand,0.0004876739627192,0.2642988667542972,0.0004876739627192,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0002819600317591,0.1528105303149955,-0.0002819600317591,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,W_log_hand,0.0333949976884201,18.986501315566205,-0.0333949976884201,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,riwayat_nddi,0.0248873408610288,14.149530250236175,0.0248873408610288,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,W_kemiringan,0.0199863982947671,11.363132318724771,0.0199863982947671,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,W_log_jarak_kanal,0.0177234882382922,10.076570026817006,-0.0177234882382922,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,W_ketinggian,0.0168968097660704,9.60656754180913,0.0168968097660704,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,W_log_jarak_sungai,0.0128424509659622,7.301489116284209,0.0128424509659622,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.012597740455104,7.162360601298493,0.012597740455104,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,W_riwayat_nddi,0.0117945600999932,6.705717812721923,-0.0117945600999932,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,nddi_tanam,0.0089966212818585,5.114968517062923,0.0089966212818585,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,mt2,0.0052739466049667,2.9984668688313274,0.0052739466049667,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,mt3,0.0045664122570427,2.5962029743102613,-0.0045664122570427,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0026330816201327,1.4970208445913085,-0.0026330816201327,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,ketinggian,0.001476799864259,0.8396246296284556,0.001476799864259,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,hujan_jendela,0.0014440298133683,0.8209934376112396,-0.0014440298133683,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,kemiringan,0.0006019301962271,0.3422233643845788,-0.0006019301962271,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0004351530311221,0.2474033289344601,-0.0004351530311221,|Koefisien × SD fitur sumber|
+SLX Queen,Menjelang panen,B dengan hujan,log_hand,0.0003363456397907,0.1912270511875458,0.0003363456397907,|Koefisien × SD fitur sumber|
+XGBoost,Awal tanam,A tanpa hujan,riwayat_nddi,1.5463645458221436,32.20888449497303,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,ketinggian,0.630095362663269,13.124116697883464,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,mt3,0.5398288369178772,11.243975233601452,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,log_jarak_kanal,0.4973074197769165,10.35830605749678,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,log_jarak_sungai,0.4600435793399811,9.582145781632306,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,log_hand,0.4144132137298584,8.631721006717124,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,kemiringan,0.4127747714519501,8.597594255542306,,Gain XGBoost
+XGBoost,Awal tanam,A tanpa hujan,mt2,0.3002219498157501,6.253256472153538,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,riwayat_nddi,2.2211506366729736,26.10913379968709,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,mt3,1.559397578239441,18.330373161068994,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,hujan_jendela,0.7538045048713684,8.860805004190787,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,ketinggian,0.7081275582313538,8.323882612843361,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,hujan_30h_sebelum,0.6930997371673584,8.147233904557044,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,mt2,0.6374006867408752,7.492503902867978,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,log_jarak_kanal,0.5772752165794373,6.785742317545925,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,log_jarak_sungai,0.4845347106456756,5.695598210209651,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,log_hand,0.4456298649311065,5.2382803653743375,,Gain XGBoost
+XGBoost,Awal tanam,B dengan hujan,kemiringan,0.4267580807209015,5.016446721654832,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,mt3,0.121949054300785,38.18199726897206,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,riwayat_nddi,0.0591723658144474,18.52674563882454,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,mt2,0.0317330881953239,9.935564435140588,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,nddi_tanam,0.0252825636416673,7.915918507557802,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,ketinggian,0.0192723628133535,6.034137029805293,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0166369974613189,5.2090095759593495,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0156443919986486,4.898226853763191,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,kemiringan,0.0149515327066183,4.681294039090975,,Gain XGBoost
+XGBoost,Menjelang panen,A tanpa hujan,log_hand,0.014746525324881,4.617106650886197,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,mt3,0.1046214923262596,26.07963691139305,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,riwayat_nddi,0.0873083248734474,21.763878161293867,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.0345033481717109,8.600859847606515,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,nddi_tanam,0.0318495631217956,7.939334677167867,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,mt2,0.0296551547944545,7.392321141613201,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,hujan_jendela,0.0253433622419834,6.317494337814379,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,ketinggian,0.022212965413928,5.5371612451677015,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,log_jarak_kanal,0.0197657328099012,4.92712466155913,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0159610733389854,3.978714011254615,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,kemiringan,0.0152695653960108,3.806337612551741,,Gain XGBoost
+XGBoost,Menjelang panen,B dengan hujan,log_hand,0.0146710313856601,3.65713739257793,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,riwayat_nddi,6.061107158660889,49.83060371433886,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,ketinggian,1.4596024751663208,11.999931797369888,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,mt3,1.459029197692871,11.995218671228072,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,log_jarak_kanal,0.8944872617721558,7.353910614367042,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,mt2,0.6242913007736206,5.132529684235519,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,log_jarak_sungai,0.6104028820991516,5.018347857537838,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,log_hand,0.5922209620475769,4.868867568023211,,Gain XGBoost
+XGBoost Optuna,Awal tanam,A tanpa hujan,kemiringan,0.4622818529605865,3.8005900928995726,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,riwayat_nddi,15.508785247802734,47.70062944353826,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,mt3,3.5300207138061523,10.85734358344656,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,ketinggian,3.0717554092407227,9.447849343205998,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,hujan_jendela,2.4761173725128174,7.615835499538915,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,hujan_30h_sebelum,1.9935780763626096,6.131681338537305,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,log_jarak_kanal,1.7615886926651,5.418147721959723,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,mt2,1.5773645639419556,4.85152649673988,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,kemiringan,0.9751182794570924,2.9991875552337897,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,log_jarak_sungai,0.8484472036361694,2.60958321470014,,Gain XGBoost
+XGBoost Optuna,Awal tanam,B dengan hujan,log_hand,0.769972026348114,2.368215803099425,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,riwayat_nddi,0.4817586839199066,35.01896885572325,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,mt3,0.4404145181179046,32.01366744048842,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,nddi_tanam,0.1282573342323303,9.323007021803418,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,mt2,0.0868862643837928,6.315749955328317,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,ketinggian,0.0714839696884155,5.196159388002368,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,log_jarak_kanal,0.0436784513294696,3.1749802916416496,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,log_hand,0.0426298342645168,3.098756469290647,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,log_jarak_sungai,0.0414587184786796,3.013628232686829,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,A tanpa hujan,kemiringan,0.0391400195658206,2.845082345035104,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,riwayat_nddi,1.0317387580871582,29.525578189063665,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,mt3,0.7898105382919312,22.602245597635,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,nddi_tanam,0.4963297843933105,14.203618640667408,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,hujan_30h_sebelum,0.4511528313159942,12.910776193902135,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,ketinggian,0.254341185092926,7.278558150789093,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,hujan_jendela,0.1822322309017181,5.2149945321736695,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,mt2,0.1535080671310424,4.392986502835966,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,log_jarak_kanal,0.1352762877941131,3.871242192933064,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,log_hand,0.0,0.0,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,log_jarak_sungai,0.0,0.0,,Gain XGBoost
+XGBoost Optuna,Menjelang panen,B dengan hujan,kemiringan,0.0,0.0,,Gain XGBoost

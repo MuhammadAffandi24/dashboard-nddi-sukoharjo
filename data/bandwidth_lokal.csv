@@ -1,0 +1,93 @@
+model,fase,skenario,koefisien,bandwidth_m
+GWR,Awal tanam,A tanpa hujan,semua,4876.497578919287
+GWR,Awal tanam,B dengan hujan,semua,4876.497578919287
+GWR,Menjelang panen,A tanpa hujan,semua,4875.500887939859
+GWR,Menjelang panen,B dengan hujan,semua,4875.500887939859
+GWR Queen,Awal tanam,A tanpa hujan,semua,2617.264507576754
+GWR Queen,Awal tanam,B dengan hujan,semua,2617.264507576754
+GWR Queen,Menjelang panen,A tanpa hujan,semua,2617.1911623505075
+GWR Queen,Menjelang panen,B dengan hujan,semua,2617.1911623505075
+MGWR,Awal tanam,A tanpa hujan,intersep,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,ketinggian,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,log_hand,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,log_jarak_kanal,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,log_jarak_sungai,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,kemiringan,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,mt2,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,mt3,4876.497578919287
+MGWR,Awal tanam,A tanpa hujan,riwayat_nddi,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,intersep,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,ketinggian,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,log_hand,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,log_jarak_kanal,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,log_jarak_sungai,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,kemiringan,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,mt2,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,mt3,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,riwayat_nddi,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,hujan_30h_sebelum,4876.497578919287
+MGWR,Awal tanam,B dengan hujan,hujan_jendela,4876.497578919287
+MGWR,Menjelang panen,A tanpa hujan,intersep,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,ketinggian,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,log_hand,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,log_jarak_kanal,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,log_jarak_sungai,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,kemiringan,18560.68505874325
+MGWR,Menjelang panen,A tanpa hujan,mt2,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,mt3,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,riwayat_nddi,4875.500887939859
+MGWR,Menjelang panen,A tanpa hujan,nddi_tanam,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,intersep,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,ketinggian,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,log_hand,18560.68505874325
+MGWR,Menjelang panen,B dengan hujan,log_jarak_kanal,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,log_jarak_sungai,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,kemiringan,18560.68505874325
+MGWR,Menjelang panen,B dengan hujan,mt2,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,mt3,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,riwayat_nddi,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,nddi_tanam,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,hujan_30h_sebelum,4875.500887939859
+MGWR,Menjelang panen,B dengan hujan,hujan_jendela,4875.500887939859
+MGWR Queen,Awal tanam,A tanpa hujan,intersep,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,ketinggian,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,log_hand,9823.418661598156
+MGWR Queen,Awal tanam,A tanpa hujan,log_jarak_kanal,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,log_jarak_sungai,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,kemiringan,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,mt2,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,mt3,2617.264507576754
+MGWR Queen,Awal tanam,A tanpa hujan,riwayat_nddi,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,intersep,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,ketinggian,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,log_hand,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,log_jarak_kanal,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,log_jarak_sungai,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,kemiringan,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,mt2,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,mt3,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,riwayat_nddi,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,hujan_30h_sebelum,2617.264507576754
+MGWR Queen,Awal tanam,B dengan hujan,hujan_jendela,2617.264507576754
+MGWR Queen,Menjelang panen,A tanpa hujan,intersep,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,ketinggian,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,log_hand,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,log_jarak_kanal,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,log_jarak_sungai,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,kemiringan,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,mt2,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,mt3,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,riwayat_nddi,2617.1911623505075
+MGWR Queen,Menjelang panen,A tanpa hujan,nddi_tanam,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,intersep,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,ketinggian,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,log_hand,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,log_jarak_kanal,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,log_jarak_sungai,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,kemiringan,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,mt2,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,mt3,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,riwayat_nddi,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,nddi_tanam,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,hujan_30h_sebelum,2617.1911623505075
+MGWR Queen,Menjelang panen,B dengan hujan,hujan_jendela,2617.1911623505075

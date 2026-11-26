@@ -1,6 +1,12 @@
 # paket untuk menjalankan dashboard (app.py) — juga dipakai Streamlit Community Cloud
 streamlit>=1.46
 plotly>=5.24
-pandas>=2.0
-numpy>=1.26
-# siapkan_data.py butuh tambahan: geopandas>=0.14 (sudah terpasang bila notebook pernah dijalankan lokal)
+pandas>=2.2,<3
+numpy>=2.0,<2.4
+scipy>=1.13
+# PKL dibuat di Kaggle dengan scikit-learn 1.6.1; sudah diuji: 1.6.1, 1.7.2, dan 1.9.1 memberi prediksi identik.
+# Python 3.14 butuh scikit-learn >= 1.7.2 (1.6.1 tidak punya paket siap pakai untuk 3.14).
+scikit-learn>=1.6.1,<2
+xgboost==3.4.1
+lightgbm==4.6.0
+# siapkan_data_pkl.py hanya butuh pandas & numpy (siapkan_data.py lama butuh tambahan geopandas>=0.14)
