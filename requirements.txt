@@ -1,0 +1,6 @@
+# paket untuk menjalankan dashboard (app.py) — juga dipakai Streamlit Community Cloud
+streamlit>=1.46
+plotly>=5.24
+pandas>=2.0
+numpy>=1.26
+# siapkan_data.py butuh tambahan: geopandas>=0.14 (sudah terpasang bila notebook pernah dijalankan lokal)

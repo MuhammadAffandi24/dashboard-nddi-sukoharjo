@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#2a78d6"
+
+[runner]
+# matikan "magic" agar ekspresi lepas di kode tidak ikut tercetak ke halaman
+magicEnabled = false
+
+[client]
+# sembunyikan tombol Deploy & menu developer (ubah ke "developer" bila perlu tombol Rerun/Clear cache)
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
